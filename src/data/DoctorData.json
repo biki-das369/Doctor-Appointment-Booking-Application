@@ -1,0 +1,60 @@
+{
+  "doctors": [
+    {
+      "id": 1,
+      "name": "Dr. Rajesh Kumar",
+      "specialization": "Cardiology",
+      "image": "https://static.vecteezy.com/system/resources/thumbnails/026/375/249/small_2x/ai-generative-portrait-of-confident-male-doctor-in-white-coat-and-stethoscope-standing-with-arms-crossed-and-looking-at-camera-photo.jpg",
+      "description": "Experienced cardiologist with over 10 years of experience in treating heart diseases."
+    },
+    {
+      "id": 2,
+      "name": "Dr. Priya Sharma",
+      "specialization": "Dermatology",
+      "image": "https://plus.unsplash.com/premium_photo-1682089874677-3eee554feb19?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170",
+      "description": "Expert dermatologist specializing in skin conditions and treatments."
+    },
+    {
+      "id": 3,
+      "name": "Dr. Anil Mehta",
+      "specialization": "Orthopedics",
+      "image": "https://images.unsplash.com/photo-1612531386530-97286d97c2d2?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170",
+      "description": "Specialized orthopedic surgeon with expertise in joint replacements and fractures."
+    },
+    {
+      "id": 4,
+      "name": "Dr. Sunita Reddy",
+      "specialization": "Neurology",
+      "image": "https://plus.unsplash.com/premium_photo-1661777828441-986ac014eb74?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170",
+      "description": "Expert neurologist specializing in brain and nervous system disorders."
+    },
+    {
+      "id": 5,
+      "name": "Dr. Rohit Verma",
+      "specialization": "Pediatrics",
+      "image": "https://plus.unsplash.com/premium_photo-1661699733041-a4e02693adf5?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170",
+      "description": "Compassionate pediatrician with a focus on child health and wellness."
+    },
+    {
+      "id": 6,
+      "name": "Dr. Meera Iyer",
+      "specialization": "Gastroenterology",
+      "image": "https://plus.unsplash.com/premium_photo-1702598773834-be6d566bb57f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=687",
+      "description": "Experienced gastroenterologist specializing in digestive system disorders."
+    },
+    {
+      "id": 7,
+      "name": "Dr. Arjun Patel",
+      "specialization": "Ophthalmology",
+      "image": "https://plus.unsplash.com/premium_photo-1664475387920-bc5c3899e4a4?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1172",
+      "description": "Expert ophthalmologist providing advanced eye care and surgery."
+    },
+    {
+      "id": 8,
+      "name": "Dr. Kavita Singh",
+      "specialization": "Psychiatry",
+      "image": "https://plus.unsplash.com/premium_photo-1681966531074-0957dc900a5f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=687",
+      "description": "Experienced psychiatrist specializing in mental health and therapy."
+    }
+  ]
+}
